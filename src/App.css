@@ -521,14 +521,22 @@ h2 { font-size: clamp(24px, 4vw, 44px); }
   text-align: center;
   transition: transform 0.2s ease;
 
+
+
   img {
     width: 80%;
-    aspect-ratio: 16 /  16;
+    aspect-ratio: 16 /  10;
     object-fit: cover;
     border-radius: 12px;
     border: 3px solid var(--accent-border);
     box-sizing: border-box;
     transition: box-shadow 0.3s ease-in-out;
+  }
+   
+  }
+
+  .project-grid.gameSlides img {
+      aspect-ratio: 1/1;   /* or 4 / 3, 3 / 4, etc. */
   }
 
   h3 {
@@ -547,7 +555,7 @@ h2 { font-size: clamp(24px, 4vw, 44px); }
 
     
   }
-}
+
 
 .project-card.featured {
   max-width: 640px;

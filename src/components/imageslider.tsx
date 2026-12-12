@@ -9,14 +9,16 @@ export type SlideItem = {
 
 type Props = {
   items: SlideItem[]
+  className?: string
 }
 
-export default function ImageSlider({ items }: Props) {
+
+export default function ImageSlider({ items, className = '' }: Props) {
   const [featured, ...rest] = items
   if (!featured) return null
 
   return (
-    <div className="project-grid">
+    <div className={`project-grid ${className}`}>
       <Link to={featured.link} className="project-card featured">
         <img src={featured.url} alt={featured.title} loading="lazy" decoding="async" />
         <h3>{featured.title}</h3>

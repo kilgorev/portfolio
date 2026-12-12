@@ -110,7 +110,7 @@ function Home() {
                <Link to="/gamedev" className="see-all">See all &rarr;</Link>
              </div>
              <article id="slides">
-              <ImageSlider items={gameSlides}/>
+              <ImageSlider items={gameSlides} className="gameSlides" />
              </article>
           </section>
           <section id="spacer"></section>
