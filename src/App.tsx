@@ -7,6 +7,7 @@ import latchawCover from './assets/images/latchaw.png'
 import engineCover from './assets/images/game_engine.png'
 import zeldaCover from './assets/images/zelda.png'
 import fishEconomyCover from './assets/images/fish-economy-cover.png'
+import peaksCover from './assets/images/PeaksAndPenguins.png'
 import ImageSlider from './components/imageslider.tsx'
 import type { SlideItem } from './components/imageslider.tsx'
 import './App.css'
@@ -17,8 +18,14 @@ const LATCHAW_URL = ''
 const engineDesc = "A custom 2D game engine I built in C++ for EECS 498, scripted with Lua through LuaBridge and compiled to the web with Emscripten."
 const battleDesc = "A Pokemon battle simulator built in R and hosted with Shiny."
 const latchawDesc = "I built the website for my dad's CPA firm, Latchaw & Kilgore, CPA, P.C., using WordPress. It showcases my abilities surrounding User Experience & Design."
-
+const PeaksAndPenguinsDesc = "Help Mama Penguin collect her babies and get back to their home. This is a turn-based strategy game that was built in 6 weeks in a team of 4 people using Unity, Blender, and C# scripting."
 const gameSlides: SlideItem[] = [
+  {
+    url: peaksCover,
+    title: 'Peaks and Penguins',
+    caption: 'Help mama penguin retrieve her babies and get back home.',
+    link: '/peaksandpenguins',
+  },
   {
     url: fishEconomyCover,
     title: 'Fish Economy',
@@ -301,6 +308,23 @@ function LatchawWebsite(){
   )
 }
 
+function PeaksAndPenguins(){
+  return(
+
+  <>
+  <Header/>
+  <h1>Peaks and Penguins</h1>
+  <div className='GamePort'>
+  <img id='PeaksCover' src={peaksCover}></img>
+  <a href='/projects/pnpv3.zip' download='pnpv3.zip'>Windows Build</a>
+  <a href='/projects/PeaksAndPenguins.zip' download='PeaksAndPenguins.zip'>Mac Build</a>
+
+          <p>{PeaksAndPenguinsDesc}</p>
+          </div>
+          </>
+  )
+}
+
 function FishEconomy(){
   return(
 
@@ -430,6 +454,7 @@ export default function App() {
         <Route path="/latchaw_website" element={<LatchawWebsite />} />
         <Route path="/zelda" element={<Zelda />} />
         <Route path="/fisheconomy" element={<FishEconomy />} />
+        <Route path="/peaksandpenguins" element={<PeaksAndPenguins />} />
       </Routes>
     </HashRouter>
   )
