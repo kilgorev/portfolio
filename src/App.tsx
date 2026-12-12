@@ -313,9 +313,8 @@ function PeaksAndPenguins(){
 
   <>
   <Header/>
-  <h1>Peaks and Penguins</h1>
   <div className='GamePort'>
-  <img id='PeaksCover' src={peaksCover}></img>
+  <img id='PeaksCover' src={peaksCover} alt='Cover Image of Peaks and Penguins'></img>
   <a href='/projects/pnpv3.zip' download='pnpv3.zip'>Windows Build</a>
   <a href='/projects/PeaksAndPenguins.zip' download='PeaksAndPenguins.zip'>Mac Build</a>
 
