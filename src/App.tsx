@@ -44,12 +44,6 @@ const gameSlides: SlideItem[] = [
     title: 'Cinderella Visual Novel',
     caption: 'Retelling of Cinderella for German Fairy Tales course, created in GODOT with assets made in Aseprite.',
     link: '/cinderella'
-  },
-  {
-    url: engineCover,
-    title: 'LollipopAK Game Engine',
-    caption: 'A custom C++ game engine with Lua scripting, physics, and a web build.',
-    link: '/lollipopak_engine'
   }
 ]
 
@@ -203,6 +197,20 @@ function GameDev(){
     <Header/>
     <h1> Game Development </h1>
     <h2>Check out my game collection!</h2>
+
+    <section>
+      <Link to="/peaksandpenguins">
+      <div className='game_article'>
+        <img src={peaksCover} className = "cover"></img>
+        <div>
+        <h3>Peaks And Penguins</h3>
+  
+        <p>{PeaksAndPenguinsDesc}</p>
+        </div>
+      </div>
+      </Link>
+    </section>
+
     <section>
       <Link to="/fisheconomy">
       <div className='game_article'>
